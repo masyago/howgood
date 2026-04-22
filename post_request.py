@@ -23,8 +23,7 @@ payload = {
     "resume": "https://bit.ly/48PAuqp",
     "location": "Seattle, WA",
     "linkedin": "https://www.linkedin.com/in/masyago/",
-    "codeLink": "",  # URL to the repo/gist containing THIS script
-    "yearsPython": 2,
+    "codeLink": "https://github.com/masyago/howgood",
     "repos": "https://github.com/masyago/validor",
     "notes": "I am excited about HowGood’s data-driven approach to sustainability and the opportunity to closely collaborate with researchers.",
 }
